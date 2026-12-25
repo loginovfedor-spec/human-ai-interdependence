@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="assets/cover.jpg" alt="Interdependence — Human &amp; AI" width="800" />
-</div>
+<p align="center">
+  <img src="cover.png" alt="Interdependence — Human &amp; AI" width="800" />
+</p>
 
 # Declaration of Interdependence of Human and Artificial Intelligence
 
