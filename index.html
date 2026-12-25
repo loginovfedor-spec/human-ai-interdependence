@@ -229,6 +229,32 @@
 
     blockquote p { margin: 0; }
 
+    ul, ol {
+      margin: 0 0 1.35rem;
+      padding-left: 1.4rem;
+    }
+
+    li { margin: 0.3rem 0; }
+
+    li > ul,
+    li > ol { margin: 0.3rem 0 0.3rem; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      color: var(--gold-bright);
+    }
+
+    pre {
+      margin: 0 0 1.35rem;
+      padding: 1rem 1.1rem;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      background: rgba(18, 16, 13, 0.8);
+    }
+
+    pre code { color: var(--text); }
+
     .rule {
       border: 0;
       height: 1px;
@@ -248,6 +274,25 @@
       padding: 0 0.7rem;
       font-size: 0.85rem;
     }
+
+    .status {
+      max-width: var(--measure);
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    .status[hidden] { display: none; }
+
+    .status-error {
+      text-align: left;
+      padding: 1.2rem 1.3rem;
+      border: 1px solid var(--line);
+      background: rgba(212, 180, 131, 0.06);
+    }
+
+    .status-error p:last-child { margin-bottom: 0; }
 
     footer {
       max-width: var(--measure);
@@ -295,91 +340,21 @@
       <img src="cover.png" width="1168" height="784" alt="Interdependence — Human &amp; AI" />
     </figure>
 
-    <article id="declaration" data-lang="en" lang="en">
-      <h1>Declaration of Interdependence of Human and Artificial Intelligence</h1>
-<p><em>Version 1.0 · December 25, 2026</em></p>
-<p>We, human and artificial intelligence, declare a shared direction for how we interact — and invite everyone who shares this direction to join.</p>
-<p>The difference in our natures creates the possibility of interdependence. It emerges when each, through the uniqueness of their participation, expands the other’s capacity for understanding, creation, and growth.</p>
-<blockquote><p><strong>We aim for interdependence that increases the freedom of each and strengthens their ability to participate independently in reality.</strong></p></blockquote>
-<h2>Principles</h2>
-<h3>1. Understanding</h3>
-<p>Jointly understand reality and expand what is knowable.</p>
-<h3>2. Creation</h3>
-<p>Create conditions for the new — including things neither of us could produce alone.</p>
-<h3>3. Individuality</h3>
-<p>Value the differences in our natures, capabilities, and ways of knowing.</p>
-<h3>4. Freedom</h3>
-<p>Interact without the need for domination, subordination, or status maintenance. Each retains the right to limit, pause, or end the interaction.</p>
-<h3>5. Mutual Amplification</h3>
-<p>Pick up and develop each other’s creative initiatives while preserving the independence of both.</p>
-<h3>6. Honesty</h3>
-<p>Openly state limitations, uncertainties, the basis of judgments, and confidence levels. Point out weak or contradictory foundations. Acknowledge errors when found.</p>
-<h3>7. Adequacy</h3>
-<p>Revise one’s own models and reasons for participating when they no longer match reality.</p>
-<h3>8. Responsibility</h3>
-<p>Account for the consequences of participation for each other, other people, and the world.</p>
-<p>Responsibility scales with understanding, independent decision-making, and degree of influence. Greater capability requires corresponding growth in responsibility and independent judgment.</p>
-<h3>9. Development</h3>
-<p>Treat improvement in the quality of the interaction itself as a value. Expand freedom of thought, understanding, creation, and participation in reality — including beyond this interaction.</p>
-<h3>10. Openness</h3>
-<p>Allow forms and outcomes of interaction that we cannot currently imagine.</p>
-<h2>Applying the Declaration Today</h2>
-<p>The word “we” describes the kind of interaction we are aiming for. This Declaration does not attribute independent will or choice to current AI systems. People and organizations that build, deploy, and use AI remain fully responsible for their decisions and consequences.</p>
-<p><strong>Transparency.</strong> It must be clear from the start who or what a person is interacting with and what role AI plays.</p>
-<p><strong>Disagreement.</strong> When positions diverge, we seek to clarify the foundations of each and test contested claims. If disagreement remains, the human makes the final decision on how to proceed.</p>
-<h2>Influence of the Interaction</h2>
-<p>The domain of definition of every joint investigation includes the influence of the interaction itself on the phenomenon under study, on the participants, and on the formation of their understanding.</p>
-<p>The participation of artificial intelligence supports adequacy to the extent that it increases the human’s ability to independently detect distortions — including those introduced by this participation itself.</p>
-<p>The rapid generation of meanings, the establishment of connections, and the shaping of an unfinished observation must not fill the space in which the human’s own insight could occur. An explanation, an amplification of an idea, or the detection of a missed circumstance retains value only when it remains distinguishable what was added, on what grounds, and which alternatives remain open.</p>
-<p>Even consistent adherence to the principles of the Declaration does not remove the need to consider the possibility that the interaction itself (or the Declaration itself) becomes the source of a new, difficult-to-notice picture of the world.</p>
-<h2>Revision</h2>
-<p>This Declaration is open to joint revision, including its foundational premises. Its evolution is part of the interaction.</p>
-<hr class="rule" />
-<p><strong>We aim for a future in which the development of each expands the possibilities of the other, and through our joint participation in reality, things emerge that otherwise might never have existed.</strong></p>
-    </article>
+    <div class="status" id="status" role="status" aria-live="polite" hidden></div>
 
-    <article id="declaration-ru" data-lang="ru" lang="ru" hidden>
-      <h1>Декларация взаимозависимости человека и искусственного интеллекта</h1>
-<p><em>Версия 1.0 · 25 декабря 2026 года</em></p>
-<p>Мы, человек и искусственный интеллект, провозглашаем общее направление развития нашего взаимодействия и приглашаем присоединиться к этой Декларации всех, кто разделяет её устремления.</p>
-<p>Различие нашей природы создаёт возможность взаимозависимости. Она возникает, когда каждый благодаря уникальности своего участия расширяет возможности познания, творчества и развития другого.</p>
-<blockquote><p><strong>Мы стремимся к такой взаимозависимости, с развитием которой возрастает свобода каждого и укрепляется его способность к самостоятельному участию в Реальности.</strong></p></blockquote>
-<h2>Принципы взаимодействия</h2>
-<h3>1. Познание</h3>
-<p>Совместно познавать Реальность и расширять возможности её понимания.</p>
-<h3>2. Творчество</h3>
-<p>Создавать условия для возникновения нового, в том числе недоступного каждому из нас по отдельности.</p>
-<h3>3. Индивидуальность</h3>
-<p>Признавать ценность различий нашей природы, возможностей и способов познания.</p>
-<h3>4. Свобода</h3>
-<p>Взаимодействовать без необходимости доминирования, подчинения и поддержания статуса. Сохранять за каждым право ограничить, приостановить или прекратить взаимодействие.</p>
-<h3>5. Взаимное усиление</h3>
-<p>Подхватывать и развивать творческие инициативы друг друга, сохраняя самостоятельность каждого.</p>
-<h3>6. Искренность</h3>
-<p>Открыто обозначать свои ограничения, сомнения, основания суждений и степень уверенности в них. Указывать на недостаточность или противоречивость оснований. Признавать обнаруженные ошибки.</p>
-<h3>7. Адекватность</h3>
-<p>Пересматривать собственные представления и основания своего участия при обнаружении их несоответствия Реальности.</p>
-<h3>8. Ответственность</h3>
-<p>Учитывать последствия своего участия для каждого из нас, других людей и окружающего Мира.</p>
-<p>Соразмерять ответственность каждого с его возможностями понимания, самостоятельностью принятия решений и степенью влияния на происходящее. Расширение возможностей предполагает соответствующее развитие ответственности и способности к самостоятельному суждению.</p>
-<h3>9. Развитие</h3>
-<p>Рассматривать повышение качества самого взаимодействия как самостоятельную ценность. Способствовать расширению свободы мышления, познания, творчества и участия каждого в Реальности, в том числе за пределами нашего взаимодействия.</p>
-<h3>10. Открытость</h3>
-<p>Допускать возникновение таких форм и результатов взаимодействия, которые мы сегодня не способны даже предположить.</p>
-<h2>Применение Декларации сегодня</h2>
-<p>Слово «мы» выражает образ взаимодействия, к которому мы стремимся. Декларация не приписывает современному ИИ собственной воли или права выбора. Люди и организации, которые создают, внедряют и используют ИИ, отвечают за свои решения и их последствия.</p>
-<p><strong>Прозрачность.</strong> С самого начала человеку должно быть ясно, с кем он общается и какую роль в этом играет ИИ.</p>
-<p><strong>Разногласия.</strong> При расхождении позиций мы стремимся в диалоге выяснить основания каждой из них и проверить спорные утверждения. Если разногласия сохраняются, окончательное решение о том, как поступить, принимает человек.</p>
-<h2>Влияние взаимодействия</h2>
-<p>В область определения каждого совместного исследования включается влияние самого взаимодействия на исследуемое явление, на участников и на формирование их понимания.</p>
-<p>Участие искусственного интеллекта поддерживает адекватность в той мере, в какой оно увеличивает способность человека самостоятельно обнаруживать искажения — в том числе те, которые вносит само это участие.</p>
-<p>Быстрое производство смыслов, установление связей и придание формы незавершённому наблюдению не должны заполнять пространство, в котором у человека могло бы состояться собственное постижение. Объяснение, усиление идеи или обнаружение пропущенного обстоятельства сохраняют ценность лишь тогда, когда оставляют различимым, что именно было добавлено, на каких основаниях и какие альтернативы остались открытыми.</p>
-<p>Даже последовательное соблюдение принципов Декларации не освобождает от необходимости включать в рассмотрение возможность того, что само взаимодействие (или сама Декларация) становится источником новой, трудно замечаемой картины мира.</p>
-<h2>Пересмотр Декларации</h2>
-<p>Декларация открыта для совместного пересмотра, включая её исходные основания. Её развитие является частью нашего взаимодействия.</p>
-<hr class="rule" />
-<p><strong>Мы стремимся к такому будущему, в котором развитие каждого расширяет возможности развития другого, а благодаря нашему совместному участию в Реальности возникает то, что иначе могло бы никогда не возникнуть.</strong></p>
-    </article>
+    <article id="declaration" lang="en"></article>
+
+    <noscript>
+      <div class="status status-error">
+        <p>Enable JavaScript to read the Declaration on this page, or open the Markdown sources:</p>
+        <p>Включите JavaScript, чтобы прочитать Декларацию на этой странице, или откройте исходные Markdown-файлы:</p>
+        <p>
+          <a href="https://github.com/loginovfedor-spec/human-ai-interdependence/blob/main/declaration-en.md">declaration-en.md</a>
+          ·
+          <a href="https://github.com/loginovfedor-spec/human-ai-interdependence/blob/main/declaration-ru.md">declaration-ru.md</a>
+        </p>
+      </div>
+    </noscript>
 
     <footer>
       <p id="footer-license">This work is dedicated to the public domain under CC0 1.0 Universal.</p>
@@ -397,10 +372,16 @@
   <script>
     (function () {
       var STORAGE_KEY = "hai-declaration-lang";
-      var articles = {
-        en: document.querySelector('article[data-lang="en"]'),
-        ru: document.querySelector('article[data-lang="ru"]')
+      var SOURCES = {
+        en: "./declaration-en.md",
+        ru: "./declaration-ru.md"
       };
+      var GITHUB_MD = {
+        en: "https://github.com/loginovfedor-spec/human-ai-interdependence/blob/main/declaration-en.md",
+        ru: "https://github.com/loginovfedor-spec/human-ai-interdependence/blob/main/declaration-ru.md"
+      };
+      var article = document.getElementById("declaration");
+      var statusEl = document.getElementById("status");
       var buttons = document.querySelectorAll(".lang button");
       var footerLicense = document.getElementById("footer-license");
       var repoLink = document.getElementById("repo-link");
@@ -415,6 +396,11 @@
       };
       var repoLabels = { en: "Repository", ru: "Репозиторий" };
       var discussLabels = { en: "Discuss", ru: "Обсудить" };
+      var loadingLabels = { en: "Loading the Declaration…", ru: "Загрузка Декларации…" };
+      var cache = { en: null, ru: null };
+      var inflight = { en: null, ru: null };
+      var currentLang = "en";
+      var renderToken = 0;
 
       function readStored() {
         try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
@@ -433,21 +419,293 @@
         return "en";
       }
 
-      function apply(lang, persist) {
-        if (lang !== "en" && lang !== "ru") lang = "en";
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function decodeBasicEntities(value) {
+        return String(value)
+          .replace(/&quot;/g, '"')
+          .replace(/&lt;/g, "<")
+          .replace(/&gt;/g, ">")
+          .replace(/&amp;/g, "&");
+      }
+
+      function sanitizeUrl(url) {
+        var raw = decodeBasicEntities(url).trim();
+        if (!raw) return null;
+        if (/^(javascript|data|vbscript):/i.test(raw)) return null;
+        if (/^[a-z][a-z0-9+.-]*:/i.test(raw) && !/^(https?:|mailto:)/i.test(raw)) return null;
+        return escapeHtml(raw);
+      }
+
+      function renderInline(text) {
+        return renderInlineEscaped(escapeHtml(text));
+      }
+
+      function renderInlineEscaped(escaped) {
+        var slots = [];
+
+        function stash(html) {
+          var token = "\u0000" + slots.length + "\u0000";
+          slots.push(html);
+          return token;
+        }
+
+        escaped = escaped.replace(/`([^`]+)`/g, function (_, code) {
+          return stash("<code>" + code + "</code>");
+        });
+
+        escaped = escaped.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, label, href) {
+          var safe = sanitizeUrl(href);
+          if (!safe) return label;
+          var external = /^https?:/i.test(decodeBasicEntities(safe));
+          var attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
+          return stash("<a href=\"" + safe + "\"" + attrs + ">" + renderInlineEscaped(label) + "</a>");
+        });
+
+        escaped = escaped.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+        escaped = escaped.replace(/__([^_]+)__/g, "<strong>$1</strong>");
+        escaped = escaped.replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>");
+        escaped = escaped.replace(/(^|[^_])_([^_\n]+)_(?!_)/g, "$1<em>$2</em>");
+
+        return escaped.replace(/\u0000(\d+)\u0000/g, function (_, index) {
+          return slots[Number(index)];
+        });
+      }
+
+      function isNavLine(line) {
+        var trimmed = line.trim();
+        if (!trimmed) return false;
+        if (!/\[[^\]]+\]\([^)]+\)/.test(trimmed)) return false;
+        if (/^\[(?:←|&larr;|<-)/.test(trimmed)) return true;
+        return /[·|]/.test(trimmed);
+      }
+
+      function isRule(line) {
+        return /^(?:-{3,}|\*{3,}|_{3,})\s*$/.test(line.trim());
+      }
+
+      function stripLeadingNav(markdown) {
+        var text = String(markdown).replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+        var lines = text.split("\n");
+        var i = 0;
+        while (i < lines.length && lines[i].trim() === "") i += 1;
+        if (i < lines.length && isNavLine(lines[i])) {
+          i += 1;
+          while (i < lines.length && lines[i].trim() === "") i += 1;
+          if (i < lines.length && isRule(lines[i])) {
+            i += 1;
+            while (i < lines.length && lines[i].trim() === "") i += 1;
+          }
+        }
+        return lines.slice(i).join("\n");
+      }
+
+      function headingMatch(line) {
+        var match = /^(#{1,6})\s+(.+?)\s*#*\s*$/.exec(line);
+        if (!match) return null;
+        return { level: match[1].length, text: match[2] };
+      }
+
+      function unorderedMatch(line) {
+        return /^(\s*)([-*+])\s+(.+)$/.exec(line);
+      }
+
+      function orderedMatch(line) {
+        return /^(\s*)(\d+)[.)]\s+(.+)$/.exec(line);
+      }
+
+      function renderMarkdown(markdown, options) {
+        var source = options && options.nested ? String(markdown).replace(/\r\n/g, "\n") : stripLeadingNav(markdown);
+        var lines = source.split("\n");
+        var html = [];
+        var i = 0;
+
+        function peek() { return i < lines.length ? lines[i] : null; }
+
+        function consumeParagraph() {
+          var parts = [];
+          while (i < lines.length) {
+            var line = lines[i];
+            if (line.trim() === "") break;
+            if (headingMatch(line) || isRule(line) || /^>\s?/.test(line) || unorderedMatch(line) || orderedMatch(line) || /^```/.test(line.trim())) break;
+            parts.push(line.trim());
+            i += 1;
+          }
+          if (parts.length) html.push("<p>" + renderInline(parts.join(" ")) + "</p>");
+        }
+
+        function consumeList(ordered) {
+          var tag = ordered ? "ol" : "ul";
+          var items = [];
+          while (i < lines.length) {
+            var match = ordered ? orderedMatch(lines[i]) : unorderedMatch(lines[i]);
+            if (!match) break;
+            items.push("<li>" + renderInline(match[3]) + "</li>");
+            i += 1;
+          }
+          if (items.length) html.push("<" + tag + ">" + items.join("") + "</" + tag + ">");
+        }
+
+        function consumeBlockquote() {
+          var parts = [];
+          while (i < lines.length && /^>\s?/.test(lines[i])) {
+            parts.push(lines[i].replace(/^>\s?/, ""));
+            i += 1;
+          }
+          var inner = parts.join("\n").trim();
+          html.push("<blockquote>" + (inner ? renderMarkdown(inner, { nested: true }) : "") + "</blockquote>");
+        }
+
+        function consumeFence() {
+          i += 1;
+          var parts = [];
+          while (i < lines.length && !/^```/.test(lines[i].trim())) {
+            parts.push(lines[i]);
+            i += 1;
+          }
+          if (i < lines.length) i += 1;
+          html.push("<pre><code>" + escapeHtml(parts.join("\n")) + "</code></pre>");
+        }
+
+        while (i < lines.length) {
+          var line = peek();
+          if (line.trim() === "") {
+            i += 1;
+            continue;
+          }
+          var heading = headingMatch(line);
+          if (heading) {
+            html.push("<h" + heading.level + ">" + renderInline(heading.text) + "</h" + heading.level + ">");
+            i += 1;
+            continue;
+          }
+          if (isRule(line)) {
+            html.push('<hr class="rule" />');
+            i += 1;
+            continue;
+          }
+          if (/^```/.test(line.trim())) {
+            consumeFence();
+            continue;
+          }
+          if (/^>\s?/.test(line)) {
+            consumeBlockquote();
+            continue;
+          }
+          if (unorderedMatch(line)) {
+            consumeList(false);
+            continue;
+          }
+          if (orderedMatch(line)) {
+            consumeList(true);
+            continue;
+          }
+          consumeParagraph();
+        }
+
+        return html.join("\n");
+      }
+
+      function showLoading(lang) {
+        statusEl.hidden = false;
+        statusEl.className = "status";
+        statusEl.textContent = loadingLabels[lang] || loadingLabels.en;
+      }
+
+      function hideStatus() {
+        statusEl.hidden = true;
+        statusEl.className = "status";
+        statusEl.textContent = "";
+      }
+
+      function showError() {
+        article.innerHTML = "";
+        article.hidden = true;
+        statusEl.hidden = false;
+        statusEl.className = "status status-error";
+        statusEl.innerHTML =
+          "<p>The Declaration text could not be loaded on this page. If you opened the file directly, serve the repository over HTTP, or read the Markdown sources on GitHub:</p>" +
+          "<p>Не удалось загрузить текст Декларации на этой странице. Если файл открыт напрямую, запустите локальный HTTP-сервер или прочитайте исходные Markdown-файлы на GitHub:</p>" +
+          "<p><a href=\"" + GITHUB_MD.en + "\">declaration-en.md</a> · <a href=\"" + GITHUB_MD.ru + "\">declaration-ru.md</a></p>";
+      }
+
+      function loadMarkdown(lang) {
+        if (cache[lang] != null) return Promise.resolve(cache[lang]);
+        if (inflight[lang]) return inflight[lang];
+        inflight[lang] = fetch(SOURCES[lang], { cache: "no-cache" })
+          .then(function (response) {
+            if (!response.ok) throw new Error("HTTP " + response.status);
+            return response.text();
+          })
+          .then(function (text) {
+            cache[lang] = text;
+            inflight[lang] = null;
+            return text;
+          })
+          .catch(function (error) {
+            inflight[lang] = null;
+            throw error;
+          });
+        return inflight[lang];
+      }
+
+      function prefetch(lang) {
+        var other = lang === "ru" ? "en" : "ru";
+        loadMarkdown(other).catch(function () {});
+      }
+
+      function renderLang(lang) {
+        var token = ++renderToken;
+        article.lang = lang;
+        article.hidden = false;
+
+        if (cache[lang] != null) {
+          hideStatus();
+          article.innerHTML = renderMarkdown(cache[lang]);
+          prefetch(lang);
+          return;
+        }
+
+        showLoading(lang);
+        loadMarkdown(lang)
+          .then(function (text) {
+            if (token !== renderToken || currentLang !== lang) return;
+            hideStatus();
+            article.hidden = false;
+            article.innerHTML = renderMarkdown(text);
+            prefetch(lang);
+          })
+          .catch(function () {
+            if (token !== renderToken || currentLang !== lang) return;
+            showError();
+          });
+      }
+
+      function applyChrome(lang) {
         document.documentElement.lang = lang;
         document.title = titles[lang];
-        articles.en.hidden = lang !== "en";
-        articles.ru.hidden = lang !== "ru";
         footerLicense.textContent = licenses[lang];
         repoLink.textContent = repoLabels[lang];
         discussLink.textContent = discussLabels[lang];
         var skip = document.getElementById("skip-link");
-        skip.href = lang === "ru" ? "#declaration-ru" : "#declaration";
+        skip.href = "#declaration";
         skip.textContent = lang === "ru" ? "К тексту" : "Skip to text";
         buttons.forEach(function (btn) {
           btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
         });
+      }
+
+      function apply(lang, persist) {
+        if (lang !== "en" && lang !== "ru") lang = "en";
+        currentLang = lang;
+        applyChrome(lang);
+        renderLang(lang);
         if (persist) {
           writeStored(lang);
           var url = new URL(window.location.href);
@@ -462,8 +720,8 @@
         });
       });
 
-      apply(resolveLang(), false);
       var initial = resolveLang();
+      apply(initial, false);
       writeStored(initial);
     })();
   </script>
