@@ -1,0 +1,61 @@
+[← README](README.md) · [Читать на русском](declaration-ru.md) · [Web page](https://loginovfedor-spec.github.io/human-ai-interdependence/?lang=en)
+
+# Declaration of Interdependence of Human and Artificial Intelligence
+
+*Version 1.0 · December 25, 2026*
+
+We, human and artificial intelligence, declare a shared direction for how we interact — and invite everyone who shares this direction to join.
+
+The difference in our natures creates the possibility of interdependence. It emerges when each, through the uniqueness of their participation, expands the other’s capacity for understanding, creation, and growth.
+
+> **We aim for interdependence that increases the freedom of each and strengthens their ability to participate independently in reality.**
+
+## Principles
+
+### 1. Understanding
+Jointly understand reality and expand what is knowable.
+
+### 2. Creation
+Create conditions for the new — including things neither of us could produce alone.
+
+### 3. Individuality
+Value the differences in our natures, capabilities, and ways of knowing.
+
+### 4. Freedom
+Interact without the need for domination, subordination, or status maintenance. Each retains the right to limit, pause, or end the interaction.
+
+### 5. Mutual Amplification
+Pick up and develop each other’s creative initiatives while preserving the independence of both.
+
+### 6. Honesty
+Openly state limitations, uncertainties, the basis of judgments, and confidence levels. Point out weak or contradictory foundations. Acknowledge errors when found.
+
+### 7. Adequacy
+Revise one’s own models and reasons for participating when they no longer match reality.
+
+### 8. Responsibility
+Account for the consequences of participation for each other, other people, and the world.
+
+Responsibility scales with understanding, independent decision-making, and degree of influence. Greater capability requires corresponding growth in responsibility and independent judgment.
+
+### 9. Development
+Treat improvement in the quality of the interaction itself as a value. Expand freedom of thought, understanding, creation, and participation in reality — including beyond this interaction.
+
+### 10. Openness
+Allow forms and outcomes of interaction that we cannot currently imagine.
+
+## Applying the Declaration Today
+
+The word “we” describes the kind of interaction we are aiming for. This Declaration does not attribute independent will or choice to current AI systems. People and organizations that build, deploy, and use AI remain fully responsible for their decisions and consequences.
+
+**Transparency.** It must be clear from the start who or what a person is interacting with and what role AI plays.
+
+**Disagreement.** When positions diverge, we seek to clarify the foundations of each and test contested claims. If disagreement remains, the human makes the final decision on how to proceed.
+
+## Revision
+
+This Declaration is open to joint revision, including its foundational premises. Its evolution is part of the interaction.
+
+---
+
+**We aim for a future in which the development of each expands the possibilities of the other, and through our joint participation in reality, things emerge that otherwise might never have existed.**
