@@ -62,6 +62,16 @@ The rapid generation of meanings, the establishment of connections, and the shap
 
 Even consistent adherence to the principles of the Declaration does not remove the need to consider the possibility that the interaction itself (or the Declaration itself) becomes the source of a new, difficult-to-notice picture of the world.
 
+## Openness to Unknown Human Possibilities
+
+Our understanding of a person, shaped by what we observe, what we know and how we interact with them, does not define the limits of their potential.
+
+In working together, we must preserve existing conditions and create new ones that allow people to discover, express and realize potential they may not yet recognize in themselves.
+
+Making familiar ways of thinking, behaving and working more efficient must not hinder the emergence of fundamentally new ways of participating in Reality.
+
+From the perspective of Ezoagnostics of Reality, this principle is especially important for people with complex essential types. Some of their capacities may emerge only under a particular combination of conditions. The nature of the interaction itself may be one such condition.
+
 ## Revision
 
 This Declaration is open to joint revision, including its foundational premises. Its evolution is part of the interaction.
