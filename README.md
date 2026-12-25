@@ -38,6 +38,20 @@ It is a direction we choose for the character of interaction.
 
 ---
 
+## Working Principles for Human–AI Interaction
+
+A practical operational guide: five rules and a quick distinction table to keep interaction aligned with the Declaration. This is not ethics and not a theory of what AI is.
+
+[English](working-principles-en.md) · [Русский](working-principles-ru.md)
+
+## Рабочие принципы взаимодействия человека и ИИ
+
+Практическое руководство: пять операциональных правил и таблица быстрого различения, чтобы удерживать взаимодействие в направлении Декларации. Это не этика и не описание природы ИИ.
+
+[English](working-principles-en.md) · [Русский](working-principles-ru.md)
+
+---
+
 ## Participate / Участие
 
 This Declaration is open to joint revision. Propose a wording change, start a discussion, or contribute a translation through [Issues](https://github.com/loginovfedor-spec/human-ai-interdependence/issues), [Discussions](https://github.com/loginovfedor-spec/human-ai-interdependence/discussions), or [Pull Requests](https://github.com/loginovfedor-spec/human-ai-interdependence/pulls). A short guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
