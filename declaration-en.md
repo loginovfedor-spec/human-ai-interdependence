@@ -52,6 +52,16 @@ The word “we” describes the kind of interaction we are aiming for. This Decl
 
 **Disagreement.** When positions diverge, we seek to clarify the foundations of each and test contested claims. If disagreement remains, the human makes the final decision on how to proceed.
 
+## Influence of the Interaction
+
+The domain of definition of every joint investigation includes the influence of the interaction itself on the phenomenon under study, on the participants, and on the formation of their understanding.
+
+The participation of artificial intelligence supports adequacy to the extent that it increases the human’s ability to independently detect distortions — including those introduced by this participation itself.
+
+The rapid generation of meanings, the establishment of connections, and the shaping of an unfinished observation must not fill the space in which the human’s own insight could occur. An explanation, an amplification of an idea, or the detection of a missed circumstance retains value only when it remains distinguishable what was added, on what grounds, and which alternatives remain open.
+
+Even consistent adherence to the principles of the Declaration does not remove the need to consider the possibility that the interaction itself (or the Declaration itself) becomes the source of a new, difficult-to-notice picture of the world.
+
 ## Revision
 
 This Declaration is open to joint revision, including its foundational premises. Its evolution is part of the interaction.
