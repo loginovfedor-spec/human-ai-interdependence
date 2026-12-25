@@ -245,7 +245,7 @@
   </style>
 </head>
 <body>
-  <a class="skip" href="#declaration">Skip to text / К тексту</a>
+  <a class="skip" id="skip-link" href="#declaration">Skip to text</a>
   <div class="wrap">
     <header class="topbar">
       <div class="brand">Human &amp; AI</div>
@@ -380,8 +380,7 @@
         if (query === "en" || query === "ru") return query;
         var stored = readStored();
         if (stored === "en" || stored === "ru") return stored;
-        var nav = (navigator.language || "").toLowerCase();
-        return nav.indexOf("ru") === 0 ? "ru" : "en";
+        return "en";
       }
 
       function apply(lang, persist) {
@@ -391,6 +390,9 @@
         articles.en.hidden = lang !== "en";
         articles.ru.hidden = lang !== "ru";
         footerLicense.textContent = licenses[lang];
+        var skip = document.getElementById("skip-link");
+        skip.href = lang === "ru" ? "#declaration-ru" : "#declaration";
+        skip.textContent = lang === "ru" ? "К тексту" : "Skip to text";
         buttons.forEach(function (btn) {
           btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
         });
